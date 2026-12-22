@@ -12,7 +12,7 @@ click==8.5.0
 coverage==7.17.0
 cryptography==50.0.2
 dnspython==2.9.0
-docutils==0.23
+docutils==0.23.1
 fqdn==1.6.0
 h11==0.16.0
 hishel==1.4.0
